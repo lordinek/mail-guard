@@ -1,0 +1,4 @@
+.env
+state.json
+mail_guard.log
+__pycache__/

@@ -1,0 +1,15 @@
+[Unit]
+Description=mail-guard (VirusTotal link scanner for email)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+# change User and the paths to match your install
+User=pi
+WorkingDirectory=/opt/mail-guard
+ExecStart=/usr/bin/python3 -I -u /opt/mail-guard/mail_guard.py
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

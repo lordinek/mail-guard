@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" aria-labelledby="t d">
+  <title id="t">Example Telegram alert</title>
+  <desc id="d">An example alert: dangerous link found, mail moved to the quarantine folder, with sender, subject and the defanged link.</desc>
+  <rect width="640" height="250" rx="14" fill="#14161a"/>
+  <rect x="24" y="24" width="592" height="202" rx="12" fill="#1f2a36"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="14.5" fill="#e6e8eb">
+    <text x="44" y="56" font-weight="700">Dangerous link found, moved to INBOX.Quarantine</text>
+    <text x="44" y="88" fill="#9db0c4">From: Account Team &lt;support@paypa1-login.example&gt;</text>
+    <text x="44" y="112" fill="#9db0c4">Subject: Your account has been limited</text>
+    <text x="44" y="146">- hxxps://paypa1-login[.]example <tspan fill="#f0766f">(14 malicious, 2 suspicious)</tspan></text>
+  </g>
+  <text x="44" y="212" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6f7c8c">Example alert. Links are defanged so a stray click does nothing.</text>
+</svg>
