@@ -23,7 +23,6 @@ Mail Guard (`mail_guard.py`) is one Python file (standard library only). It logs
 | Gmail / Google Workspace | imap.gmail.com | needs 2FA + an app password, IMAP enabled |
 | Outlook / Microsoft 365 | outlook.office365.com | personal accounts need an app password; some companies block IMAP |
 | iCloud | imap.mail.me.com | app-specific password |
-| Hostinger | imap.hostinger.com | normal mailbox password |
 | Yahoo | imap.mail.yahoo.com | app password |
 | Other | check the provider's help page | port 993 (SSL) |
 
