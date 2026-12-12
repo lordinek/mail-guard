@@ -2,7 +2,7 @@
 
 Phishing mail works because one click is enough. Mail Guard checks the links in every new email on VirusTotal before you get the chance to click. If a link is bad, the mail moves to a Quarantine folder and you get a Telegram message.
 
-It is one Python file with no dependencies. It works with any IMAP mailbox: Gmail, Outlook, iCloud, Hostinger, your own domain.
+It is one Python file with no dependencies. It works with any IMAP mailbox: Gmail, Outlook, iCloud, Yahoo, your own domain.
 
 ![What happens to a new email](docs/flow.svg)
 
