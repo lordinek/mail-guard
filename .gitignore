@@ -2,3 +2,13 @@
 state.json
 mail_guard.log
 __pycache__/
+
+# Link Guard (desktop)
+desktop/venv/
+desktop/build/
+desktop/exe/
+desktop/config.json
+desktop/cache.json
+desktop/.env
+*.spec
+desktop/exe_yeni/
