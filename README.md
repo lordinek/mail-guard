@@ -14,12 +14,6 @@ When something is wrong, Telegram tells you who sent it, what the subject was an
 
 Mail is never deleted. If Mail Guard gets it wrong, drag the mail back to the inbox.
 
-## Also: Link Guard for Windows
-
-Hover over any link on your PC and see if VirusTotal flags it, right next to your cursor. It lives in the system tray and uses almost no CPU. Download `LinkGuard.exe` from [Releases](https://github.com/lordinek/mail-guard/releases) and paste your free VirusTotal key. More in [desktop/](desktop/).
-
-<img src="docs/link-guard-window.png" alt="Link Guard window" width="320"> <img src="docs/link-guard-verdicts.png" alt="Safe, suspicious and dangerous verdicts" width="320">
-
 ## Install it with an AI
 
 Paste this repo's link into Claude, ChatGPT or Gemini and say:
